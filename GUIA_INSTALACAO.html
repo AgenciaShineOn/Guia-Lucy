@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Guia de Instalação — Lucy & Agente Local (Agência ShineOn)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 36px auto; padding: 0 20px; background: #0f172a; color: #e2e8f0; line-height: 1.65; }
+    h1 { color: #38bdf8; margin-bottom: 6px; }
+    h2 { color: #f8fafc; margin-top: 0; font-size: 1.15rem; }
+    .subtitle { color: #94a3b8; margin-top: 0; margin-bottom: 24px; }
+    .card { background: #1e293b; border-radius: 10px; padding: 20px 24px; margin: 16px 0; border: 1px solid #334155; }
+    .step-badge { display: inline-block; background: #38bdf8; color: #0f172a; font-weight: 700; font-size: 0.78rem; padding: 2px 9px; border-radius: 999px; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.04em; }
+    a.btn { display: inline-block; background: #10b981; color: #062b1f; font-weight: bold; padding: 9px 16px; border-radius: 8px; text-decoration: none; margin: 6px 8px 6px 0; }
+    a.btn:hover { background: #34d399; }
+    a.btn-sec { background: #334155; color: #f8fafc; }
+    a.btn-sec:hover { background: #475569; }
+    code { background: #0f172a; padding: 2px 6px; border-radius: 4px; color: #38bdf8; font-size: 0.92em; }
+    ul, ol { padding-left: 20px; margin: 8px 0 0; }
+    li { margin-bottom: 6px; }
+    .tip { background: #0f172a; border-left: 3px solid #f59e0b; padding: 10px 14px; border-radius: 4px; margin-top: 12px; font-size: 0.92rem; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <h1>Guia de Instalação — Lucy & Agente Local</h1>
+  <p class="subtitle">Agência ShineOn · Passo a passo completo para Windows, sem precisar mexer em código.</p>
+
+  <div class="card">
+    <span class="step-badge">Passo 1</span>
+    <h2>Baixar e extrair a pasta do projeto</h2>
+    <ol>
+      <li>Na página do projeto no GitHub, clique no botão verde <strong>Code</strong> e depois em <strong>Download ZIP</strong>.</li>
+      <li>Quando terminar de baixar, clique com o botão direito no arquivo <code>.zip</code> e escolha <strong>Extrair tudo...</strong> (recomendado: na Área de Trabalho).</li>
+      <li>Abra a pasta extraída — você verá arquivos como <code>1_instalar_agente.bat</code> e <code>Iniciar_Assistente_ShineOn.bat</code>.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <span class="step-badge">Passo 2</span>
+    <h2>Gerar sua chave gratuita da NVIDIA (1 minuto)</h2>
+    <p>A Lucy vem configurada por padrão com a <strong>NVIDIA NIM</strong>, que oferece chave gratuita para uso na agência.</p>
+    <a class="btn" href="https://build.nvidia.com/" target="_blank">Abrir build.nvidia.com</a>
+    <ol>
+      <li>Crie ou entre na sua conta na NVIDIA.</li>
+      <li>Clique em <strong>Get API Key</strong> / <strong>Generate Key</strong>.</li>
+      <li>Copie a chave gerada — ela sempre começa com <code>nvapi-</code>. Deixe ela copiada para o próximo passo.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <span class="step-badge">Passo 3</span>
+    <h2>Rodar o instalador no Windows</h2>
+    <ol>
+      <li>Dentro da pasta extraída, dê <strong>dois cliques</strong> em <code>1_instalar_agente.bat</code>.</li>
+      <li>Uma janela preta vai abrir e instalar automaticamente Python, Node.js, Git, Cline CLI e os componentes locais da Lucy.</li>
+      <li>Quando o terminal pedir, <strong>cole sua chave <code>nvapi-</code></strong> (botão direito ou <code>Ctrl + V</code>) e aperte <strong>Enter</strong>.</li>
+      <li>Espere aparecer a mensagem <code>INSTALACAO CONCLUIDA!</code> e feche a janela.</li>
+    </ol>
+    <div class="tip">
+      <strong>Dica:</strong> se o Windows mostrar um aviso azul de segurança ao abrir o <code>.bat</code>, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="step-badge">Passo 4</span>
+    <h2>Abrir e usar a Lucy no dia a dia</h2>
+    <ol>
+      <li>Para iniciar, dê dois cliques em <code>Iniciar_Assistente_ShineOn.bat</code>.</li>
+      <li>A Lucy vai aparecer flutuando na sua tela. Clique nela para abrir o chat e fazer perguntas ou pedir ajuda técnica (ex.: <em>"Meu WhatsApp Web fica desconectando"</em>).</li>
+      <li>Se quiser recolher enquanto trabalha, clique no <strong>Modo Diamante</strong>.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <span class="step-badge">Passo 5 (Opcional)</span>
+    <h2>Ativar os botões no navegador (ChatGPT / Claude)</h2>
+    <p>Se você também quiser executar planos direto do <code>chatgpt.com</code> ou <code>claude.ai</code> na sua pasta <code>Agente_Workspace</code>:</p>
+    <a class="btn btn-sec" href="https://www.tampermonkey.net/" target="_blank">Instalar Tampermonkey</a>
+    <ol>
+      <li>Abra <code>chrome://extensions</code> (ou <code>edge://extensions</code> / <code>brave://extensions</code>).</li>
+      <li>Ative o <strong>Modo do desenvolvedor</strong> no canto superior direito.</li>
+      <li>Clique em <strong>Detalhes</strong> no cartão do Tampermonkey e ative <strong>Permitir scripts de usuário</strong>.</li>
+      <li>Clique no ícone do Tampermonkey → <strong>Criar novo script</strong>, apague tudo, cole o conteúdo de <code>script_tampermonkey.js</code> e salve com <code>Ctrl + S</code>.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <span class="step-badge">Extra</span>
+    <h2>Quer trocar de provedor ou modelo depois?</h2>
+    <p>Sem problema! Com a Lucy aberta, clique no ícone <strong>⚙</strong> no rodapé do balão:</p>
+    <ul>
+      <li>Escolha o slot que quer editar (<strong>Principal</strong>, <strong>Fallback 1</strong> ou <strong>Fallback 2</strong>).</li>
+      <li>Troque entre <strong>NVIDIA NIM</strong>, <strong>OpenAI (GPT)</strong>, <strong>Anthropic (Claude)</strong>, <strong>Google (Gemini)</strong>, <strong>DeepSeek</strong> ou <strong>Personalizado</strong>.</li>
+      <li>Cole a chave da API e clique em <strong>Buscar</strong> para puxar a lista atualizada de modelos da sua conta.</li>
+      <li>Clique em <strong>Salvar</strong> e reinicie o proxy do LiteLLM para aplicar.</li>
+    </ul>
+  </div>
+</body>
+</html>
